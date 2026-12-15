@@ -41,6 +41,8 @@ header {
     white-space: nowrap;
     margin: 0;
     padding: 0;
+    
+    z-index: 2;
 }
 .bildeigenschaften {
     display: flex;
@@ -52,8 +54,8 @@ header {
     align-items: start;
     justify-items: center;
     grid-template-rows: 9vw 1fr 2fr;
-    grid-template-columns: 0.1fr 1fr 2fr 1fr 0.1fr;
-    grid-template-areas: "menu header header header bar"
+    grid-template-columns: 0.1fr 1fr 2fr 1fr 0.15fr;
+    grid-template-areas: "header header header header header"
                          "menu voidOne voidOne voidOne bar"
                          "menu voidTwo picture voidThree bar";
                          
@@ -74,9 +76,74 @@ header {
 }
 .gridMenu {
     grid-area: menu;
-    background-color: #0A1033;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
     width: 100%;
     height: 100%;
+    z-index: 1;
+}
+.gridMenu:has(.menuItem:hover) .menuItem:not(:hover) {
+    opacity: 0.2;
+}
+.menuBackground {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: #0A1033;
+
+    transform: scaleX(0.38);
+    transform-origin: left center;
+    transition: transform 0.15s ease-out;
+
+    z-index: -1;
+}
+.menuItem {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    min-height: 10%;
+
+    padding-left: 7%;
+    box-sizing: border-box;
+
+    transition: opacity 0.4s ease-out;
+}
+.menuIcon {
+    width: 25%;
+    height: auto;
+    object-fit: contain;
+
+    margin-top: 20%;
+    margin-bottom: 20%;    
+}
+.menuText {
+    font-family: 'notable', sans-serif;
+    color: #35C02A;
+    font-size: 1.2vw;
+    white-space: nowrap;
+
+    opacity: 0;
+    margin-left: 15%;
+
+    transition: opacity 0.15s ease-out;
+}
+.gridMenu:hover .menuBackground {
+    transform: scaleX(1.7);
+}
+
+.gridMenu:hover .menuText {
+    opacity: 1;
 }
 .gridBar {
     grid-area: bar;
