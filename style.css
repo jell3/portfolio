@@ -23,3 +23,34 @@
     
     z-index: 2;
 }
+.infoText {
+    font-family: 'notable', sans-serif;
+    color: #FEF0DD;
+    font-size: 1vw;
+    white-space: nowrap;
+
+    transition: opacity 0.15s ease-out;
+}
+.texteigenschaftenCVCategory {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+    text-decoration: underline;
+    text-decoration-color: #0A1033;
+
+    font-size: 4vw;
+    white-space: nowrap;
+}
+.texteigenschaftenCVAttribute {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+
+    font-size: 2vw;
+    white-space: nowrap;
+}
+.texteigenschaftenCVInfo {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+
+    font-size: 1vw;
+    white-space: nowrap;
+}

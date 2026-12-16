@@ -141,14 +141,6 @@ header {
     align-items: center;
     gap: 10%;
 }
-.infoText {
-    font-family: 'notable', sans-serif;
-    color: #FEF0DD;
-    font-size: 1vw;
-    white-space: nowrap;
-
-    transition: opacity 0.15s ease-out;
-}
 .infoIcon {
     width: 24px;
     height: 24px;

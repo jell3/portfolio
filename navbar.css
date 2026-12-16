@@ -21,7 +21,9 @@
     justify-content: flex-start;
 
     width: 100%;
-    min-height: 10%;
+    height: 9vm;
+    min-height: 9vm;
+    flex-shrink: 0;
 
     padding-left: 7%;
     box-sizing: border-box;
@@ -52,7 +54,6 @@
 .gridMenu:hover .menuBackground {
     transform: scaleX(1.7);
 }
-
 .gridMenu:hover .menuText {
     opacity: 1;
 }
