@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'notable';
+    src: url('./font/Notable-Regular.ttf') 
+    format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+.texteigenschaften {
+    font-family: 'notable', sans-serif;
+    color: #FEF0DD;
+
+    height: 100%;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 8.4vw;
+    white-space: nowrap;
+    margin: 0;
+    padding: 0;
+    
+    z-index: 2;
+}

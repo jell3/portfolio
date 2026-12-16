@@ -1,0 +1,58 @@
+.menuBackground {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: #0A1033;
+
+    transform: scaleX(0.38);
+    transform-origin: left center;
+    transition: transform 0.15s ease-out;
+
+    z-index: -1;
+}
+.menuItem {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    min-height: 10%;
+
+    padding-left: 7%;
+    box-sizing: border-box;
+
+    cursor: pointer;
+
+    transition: opacity 0.4s ease-out;
+}
+.menuIcon {
+    width: 25%;
+    height: auto;
+    object-fit: contain;
+
+    margin-top: 20%;
+    margin-bottom: 20%;    
+}
+.menuText {
+    font-family: 'notable', sans-serif;
+    color: #35C02A;
+    font-size: 1.2vw;
+    white-space: nowrap;
+
+    opacity: 0;
+    margin-left: 15%;
+
+    transition: opacity 0.15s ease-out;
+}
+.gridMenu:hover .menuBackground {
+    transform: scaleX(1.7);
+}
+
+.gridMenu:hover .menuText {
+    opacity: 1;
+}
