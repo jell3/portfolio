@@ -1,3 +1,4 @@
+@media (min-aspect-ratio: 4/3) {
 html, body {
     margin: 0%;
     height: 100%;
@@ -154,4 +155,5 @@ header {
 }
 .gridEducation:has(.circleFour:hover) .textPrimarySchool {
     opacity: 1;
+}
 }

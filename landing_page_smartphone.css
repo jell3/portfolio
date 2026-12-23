@@ -1,3 +1,4 @@
+@media (max-aspect-ratio: 0.6) {
 html, body {
     margin: 0%;
     height: 100%;
@@ -87,11 +88,17 @@ header {
 
     position: relative;
 
+    bottom: 0;
+
     transition: transform 1s ease-out;
+    bottom: -55%;
 }
 .gridPictureImg img {
-    max-width: 100%;
-    max-height: 100%;
+    
+    height: 170%;
+    width: 170%;
+    max-width: 170%;
+    max-height: 170%;
     object-fit: contain;
     transform-origin: bottom center;
     z-index: 1;
@@ -100,8 +107,8 @@ header {
     content: "";
     position: absolute;
 
-    width: 80%;
-    height: 150%;
+    width: 190%;
+    height: 190%;
 
     background-color: #0A1033;
     border-radius: 50%;
@@ -115,21 +122,21 @@ header {
     transform: translateX(8%) scale(1.1);
 }
 .gridPicture:hover .gridPictureImg::before {
-    transform: translateX(-18%) scale(1.1);
+    transform: translateX(-8%) scale(1.1);
 }
 
 .infoContainer {
     position: absolute;
 
-    left: 0;
-    bottom: 45%;
+    left: -30%;
+    bottom: 75%;
 
     display: flex;
     flex-direction: column;
     gap: 15px;
 
     opacity: 0;
-    transform: translateX(-40px);
+    transform: translateX(40px);
 
     transition: opacity 1s ease-out,
                 transform 1s ease-out;
@@ -142,11 +149,20 @@ header {
     gap: 10%;
 }
 .infoIcon {
-    width: 24px;
-    height: 24px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
 }
 .gridPicture:hover .infoContainer {
     opacity: 1;
     transform: translateX(0);
+}
+.infoText {
+    font-family: 'notable', sans-serif;
+    color: #FEF0DD;
+    font-size: 3vw;
+    white-space: nowrap;
+
+    transition: opacity 0.15s ease-out;
+}
 }

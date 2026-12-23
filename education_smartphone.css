@@ -1,0 +1,166 @@
+@media (max-aspect-ratio: 0.6) {
+html, body {
+    margin: 0%;
+    height: 100%;
+    width: 100%;
+    background-color: #FEF0DD;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+header {
+    background-color: #0A1033;
+    width: 100%;
+    height: 100%;
+    line-height: 100px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.flexContainerNav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.gridEducation {
+    display: grid;
+    align-items: start;
+    justify-items: center;
+    grid-template-rows: 9vw 2fr 2fr;    
+    grid-template-columns: 
+        0.1fr minmax(0, 2fr) minmax(0, 2fr) minmax(0, 0.15fr);
+    grid-template-areas: "header header header header"
+                         "menu textOne timelineOne bar"
+                         "menu timelineTwo textTwo bar";                                     
+}
+.gridHeader {
+    grid-area: header;
+}
+.gridMenu {
+    grid-area: menu;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+.gridMenu:has(.menuItem:hover) .menuItem:not(:hover) {
+    opacity: 0.2;
+    z-index: 1000;
+}
+.gridBar {
+    grid-area: bar;
+    background-color: #0A1033;
+    width: 100%;
+    height: 100%;
+}
+.gridTextOne {
+    grid-area: textOne;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+}
+.gridTextTwo {
+    grid-area: textTwo;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    text-align: right;
+    padding-top: 50%;
+    padding-right: 5%;
+
+    box-sizing: border-box;
+}
+.textAlignment {
+    padding-top: 3vh;
+    opacity: 0.25;
+    transition: opacity 0.4s ease;
+}
+.gridTimelineOne {
+    grid-area: timelineOne;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.gridTimelineTwo {
+    grid-area: timelineTwo;
+}
+.lineDesign {
+    position: absolute;
+    top: 37.5%;
+    left: 75%;
+
+    width: 55vh;
+    height: 0;
+    border-top: 3px dashed #0A1033;
+    transform: rotate(125deg);
+    transform-origin: left bottom;
+    z-index: 10;
+}
+.backgroundCircle {
+    position: absolute;
+    width: 4.5vw;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: #0A1033;
+    z-index: 11;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 101;
+}
+.circleOne {
+    left: 67%;
+    top: 37%;
+}
+.circleTwo {
+    border-style: solid;
+    border-top-color: #D90026;
+    border-left-color: #FFDB44;
+    border-right-color: #FFDB44;
+    border-bottom-color: #D90026;
+    left: 11%;
+    top: 68%;
+}
+.circleThree {
+    left: -45%;
+    top: 99%;
+}
+.circleFour {
+    left: -101%;
+    top: 130%;
+}
+.circleIcon {
+    width: 55%;
+    height: 55%;
+    object-fit: contain;
+
+    z-index: 102;
+}
+.gridEducation:has(.circleOne:hover) .textBachelor {
+    opacity: 1;
+}
+.gridEducation:has(.circleTwo:hover) .textSpain {
+    opacity: 1;
+}
+.gridEducation:has(.circleThree:hover) .textSchool {
+    opacity: 1;
+}
+.gridEducation:has(.circleFour:hover) .textPrimarySchool {
+    opacity: 1;
+}
+}

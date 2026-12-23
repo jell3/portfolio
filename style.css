@@ -23,14 +23,7 @@
     
     z-index: 2;
 }
-.infoText {
-    font-family: 'notable', sans-serif;
-    color: #FEF0DD;
-    font-size: 1vw;
-    white-space: nowrap;
-
-    transition: opacity 0.15s ease-out;
-}
+@media (min-aspect-ratio: 4/3) {
 .texteigenschaftenCVCategory {
     font-family: 'notable', sans-serif;
     color: #0A1033;
@@ -53,4 +46,56 @@
 
     font-size: 1vw;
     white-space: nowrap;
+}
+}
+
+@media (max-aspect-ratio: 0.6) {
+.texteigenschaftenCVCategory {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+    text-decoration: underline;
+    text-decoration-color: #0A1033;
+
+    font-size: 5vw;
+    white-space: nowrap;
+}
+.texteigenschaftenCVAttribute {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+
+    font-size: 3vw;
+    white-space: nowrap;
+}
+.texteigenschaftenCVInfo {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+
+    font-size: 1.5vw;
+    white-space: nowrap;
+}
+}
+@media (max-aspect-ratio: 4/3) and (min-aspect-ratio: 0.6) {
+.texteigenschaftenCVCategory {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+    text-decoration: underline;
+    text-decoration-color: #0A1033;
+
+    font-size: 5vw;
+    white-space: nowrap;
+}
+.texteigenschaftenCVAttribute {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+
+    font-size: 3vw;
+    white-space: nowrap;
+}
+.texteigenschaftenCVInfo {
+    font-family: 'notable', sans-serif;
+    color: #0A1033;
+
+    font-size: 1.5vw;
+    white-space: nowrap;
+}
 }
