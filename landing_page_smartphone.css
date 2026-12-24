@@ -128,7 +128,7 @@ header {
 .infoContainer {
     position: absolute;
 
-    left: -15%;
+    left: -10%;
     bottom: 85%;
 
     display: flex;
@@ -149,8 +149,8 @@ header {
     gap: 10%;
 }
 .infoIcon {
-    width: 24px;
-    height: 24px;
+    width: 1.75vh;
+    height: auto;
     object-fit: contain;
 }
 .gridPicture:hover .infoContainer {
@@ -160,7 +160,7 @@ header {
 .infoText {
     font-family: 'notable', sans-serif;
     color: #FEF0DD;
-    font-size: 2vw;
+    font-size: 1.25vh;
     white-space: nowrap;
 
     transition: opacity 0.15s ease-out;

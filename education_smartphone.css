@@ -100,13 +100,13 @@ header {
 }
 .lineDesign {
     position: absolute;
-    top: 37.5%;
+    top: 50%;
     left: 75%;
 
-    width: 60vh;
+    width: 47.5vh;
     height: 0;
     border-top: 3px dashed #0A1033;
-    transform: rotate(132deg);
+    transform: rotate(135deg);
     transform-origin: left bottom;
     z-index: 10;
 }
@@ -125,7 +125,7 @@ header {
 }
 .circleOne {
     left: 67%;
-    top: 37%;
+    top: 50%;
 }
 .circleTwo {
     border-style: solid;
@@ -133,16 +133,16 @@ header {
     border-left-color: #FFDB44;
     border-right-color: #FFDB44;
     border-bottom-color: #D90026;
-    left: 11%;
-    top: 68%;
+    left: 13%;
+    top: 78%;
 }
 .circleThree {
-    left: -45%;
-    top: 99%;
+    left: -41%;
+    top: 105%;
 }
 .circleFour {
-    left: -101%;
-    top: 130%;
+    left: -95%;
+    top: 132%;
 }
 .circleIcon {
     width: 55%;

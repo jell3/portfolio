@@ -1,4 +1,4 @@
-@media (min-aspect-ratio: 4/3) {
+@media (min-aspect-ratio: 1.9) and (max-aspect-ratio: 1.99){
 html, body {
     margin: 0%;
     height: 100%;
@@ -143,8 +143,8 @@ header {
     gap: 10%;
 }
 .infoIcon {
-    width: 24px;
-    height: 24px;
+    width: 1.5vw;
+    height: auto;
     object-fit: contain;
 }
 .gridPicture:hover .infoContainer {
