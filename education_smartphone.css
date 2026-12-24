@@ -1,4 +1,4 @@
-@media (max-aspect-ratio: 0.6) {
+@media (max-aspect-ratio: 3/4) {
 html, body {
     margin: 0%;
     height: 100%;
@@ -103,10 +103,10 @@ header {
     top: 37.5%;
     left: 75%;
 
-    width: 55vh;
+    width: 60vh;
     height: 0;
     border-top: 3px dashed #0A1033;
-    transform: rotate(125deg);
+    transform: rotate(132deg);
     transform-origin: left bottom;
     z-index: 10;
 }

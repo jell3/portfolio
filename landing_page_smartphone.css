@@ -1,4 +1,4 @@
-@media (max-aspect-ratio: 0.6) {
+@media (max-aspect-ratio: 3/4) {
 html, body {
     margin: 0%;
     height: 100%;
@@ -128,8 +128,8 @@ header {
 .infoContainer {
     position: absolute;
 
-    left: -30%;
-    bottom: 75%;
+    left: -15%;
+    bottom: 85%;
 
     display: flex;
     flex-direction: column;
@@ -149,8 +149,8 @@ header {
     gap: 10%;
 }
 .infoIcon {
-    width: 32px;
-    height: 32px;
+    width: 24px;
+    height: 24px;
     object-fit: contain;
 }
 .gridPicture:hover .infoContainer {
@@ -160,7 +160,7 @@ header {
 .infoText {
     font-family: 'notable', sans-serif;
     color: #FEF0DD;
-    font-size: 3vw;
+    font-size: 2vw;
     white-space: nowrap;
 
     transition: opacity 0.15s ease-out;
